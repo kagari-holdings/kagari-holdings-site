@@ -1,0 +1,39 @@
+name: Site checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  site-checks:
+    name: Site checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the proposed revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Check pages and links
+        run: node scripts/check-site.mjs
+      - name: Check local font coverage
+        run: node scripts/update-fonts.mjs --check
+      - name: Build production output
+        run: node scripts/build.mjs
+      - name: Build preview output
+        run: node scripts/build.mjs
+        env:
+          VERCEL_ENV: preview

@@ -2,6 +2,8 @@
 
 Static corporate website, hosted on Vercel. Production deploys from `main`.
 
+The repository belongs to the `kagari-holdings` organization. See [CONTRIBUTING.md](CONTRIBUTING.md) for branch, preview, review and publication rules.
+
 ## November 19 Revision
 
 The approved revision has seven primary pages: home, philosophy, principal investment (`/business/`), consulting, investment policy, representative message (`/team/`), and contact. Existing news, electronic notices and privacy policy remain available.
