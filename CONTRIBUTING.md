@@ -13,11 +13,17 @@ Repository: https://github.com/kagari-holdings/kagari-holdings-site
 
 ## Production controls
 
-`main` is the production branch. Changes from contributors require code-owner approval and passing `Site checks`. New commits invalidate earlier approvals. Only @Tomo-Kgr may update `main`; force pushes and branch deletion are disabled.
+`main` is the production branch. Changes from contributors require code-owner approval, passing `Site checks` and a successful Vercel preview. New commits invalidate earlier approvals. Only @Tomo-Kgr may update `main`; force pushes and branch deletion are disabled.
 
 The owner may publish their own approved changes without a separate reviewer, but required checks still apply. Contributors and AI assistants must not bypass review, change these controls, or deploy directly to production. Publication still requires explicit user approval.
 
 Claude and other editing tools must work on a branch and open a pull request. Repository access does not grant permission to publish, change DNS, add billing, modify account permissions, or share internal documents.
+
+## Connected services
+
+The organization's Claude GitHub MCP Connector has access to this repository. In Claude, select `kagari-holdings/kagari-holdings-site` and read this guide and the README before proposing a change.
+
+The Vercel GitHub App connects this repository to the existing `kagari-holdings-site` project. Branch updates create previews; approved changes merged into `main` update `https://kagariholdings.com/`. Do not create a replacement project or change domain settings when proposing website edits.
 
 ## Credentials and source material
 
