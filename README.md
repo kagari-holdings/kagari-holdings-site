@@ -35,7 +35,7 @@ After adding characters, regenerate local font subsets with `node scripts/update
 
 ## Review and Publication
 
-Keep revisions needing approval on a separate `codex/` branch. Push that branch for a Vercel Preview deployment; **do not push to `main` until the user approves publication**. Vercel Preview builds receive `noindex, nofollow` metadata and a disallow-all robots file. Canonical URLs continue to point to the production domain.
+Keep revisions on a separate branch such as `codex/`, `claude/` or `feature/`. Push that branch for a Vercel Preview deployment and open a pull request. A Write collaborator may approve publication of their own change after checking the latest preview, then merge the PR once `Site checks` and `Vercel` pass. **Do not push directly to `main`, bypass checks, or publish before the requesting person approves.** No separate maintainer approval is required. Vercel Preview builds receive `noindex, nofollow` metadata and a disallow-all robots file. Canonical URLs continue to point to the production domain.
 
 The optional local-only `node scripts/build.mjs --preview` mode includes the recruitment draft from `.drafts/`. Never upload that output. The public recruitment placeholder stays noindex and unlinked.
 
