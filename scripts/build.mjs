@@ -98,7 +98,7 @@ for (const file of [
 for (const file of await fs.readdir(path.join(root, "assets/images"))) {
   if (
     /\.(?:png|webp|avif|svg|jpe?g)$/i.test(file) &&
-    !/^kagari-og-20261108|^kagaribi-(?:840|1680)|^icon-/.test(file)
+    !/^kagari-og-(?:20261108|20261119)|^kagaribi-(?:840|1680)|^icon-/.test(file)
   )
     await copy(`assets/images/${file}`);
 }

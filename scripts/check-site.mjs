@@ -41,7 +41,7 @@ for (const route of routes) {
     `${route}: unpublished material`,
   );
   assert(
-    html.includes("kagari-og-20261119.png"),
+    html.includes("kagari-og-20261221.png"),
     `${route}: current social image`,
   );
   assert(html.includes("Tokyo, Japan"), `${route}: footer`);
@@ -108,7 +108,7 @@ for (const route of ["group", "case-studies", "recruit"]) {
   assert(html.includes("noindex"), `${route}: unpublished`);
   assert(!sitemap.includes(`/${route}/`));
 }
-await fs.access(path.join(root, "assets/images/kagari-og-20261119.png"));
+await fs.access(path.join(root, "assets/images/kagari-og-20261221.png"));
 await fs.access(path.join(root, "assets/fonts/Cinzel-OFL.txt"));
 console.log(
   `Site checks passed: ${routes.length} public pages, ${links} local references, ${retired.length} redirects. Preserved representative passages are explicit wording exceptions.`,

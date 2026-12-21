@@ -11,7 +11,7 @@ const footer = home.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)[0];
 const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "篝ホールディングス株式会社",
+  name: "Kagari Holdings株式会社",
   alternateName: "Kagari Holdings Co., Ltd.",
   url: "https://kagariholdings.com/",
   email: "info@kagariholdings.com",
@@ -87,16 +87,16 @@ for (const file of files) {
     "og:description": description,
     "og:url": url,
     "og:image":
-      "https://kagariholdings.com/assets/images/kagari-og-20261119.png",
+      "https://kagariholdings.com/assets/images/kagari-og-20261221.png",
     "og:image:width": "1200",
     "og:image:height": "630",
     "og:image:alt":
-      "篝ホールディングス株式会社 灯を継ぐ 日本の知恵・技術・心を、次の世代へ",
+      "Kagari Holdings株式会社 灯を継ぐ 日本の知恵・技術・心を、次の世代へ",
     "twitter:card": "summary_large_image",
     "twitter:title": title,
     "twitter:description": description,
     "twitter:image":
-      "https://kagariholdings.com/assets/images/kagari-og-20261119.png",
+      "https://kagariholdings.com/assets/images/kagari-og-20261221.png",
   };
   html = html.replace(
     "</head>",
