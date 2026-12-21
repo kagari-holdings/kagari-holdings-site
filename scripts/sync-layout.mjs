@@ -87,7 +87,7 @@ for (const file of files) {
     "og:description": description,
     "og:url": url,
     "og:image":
-      "https://kagariholdings.com/assets/images/kagari-og-20261119.png",
+      "https://kagariholdings.com/assets/images/kagari-og-20261221.png",
     "og:image:width": "1200",
     "og:image:height": "630",
     "og:image:alt":
@@ -96,7 +96,7 @@ for (const file of files) {
     "twitter:title": title,
     "twitter:description": description,
     "twitter:image":
-      "https://kagariholdings.com/assets/images/kagari-og-20261119.png",
+      "https://kagariholdings.com/assets/images/kagari-og-20261221.png",
   };
   html = html.replace(
     "</head>",
